@@ -1,0 +1,254 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/NbRu9t7z3Ts
+
+00:00:00.000 No text
+00:00:00.180 Hi, in this tutorial, I will show you how to use the Arduino IDE to compile and flash the
+00:00:06.300 ESP8266 deauther project onto a development board like this Wemos d1 Mini here.
+00:00:12.150 There are multiple ways you can install the  deauther firmware, but here I want to focus
+00:00:16.410 on using the Arduino IDE because once you know what to do, you will be able to
+00:00:21.450 replicate the same steps for most, if not all, Arduino projects.
+00:00:25.000 No text
+00:00:25.950 Ok, before we get started, I want to take a quick minute to show you how to find the
+00:00:30.750 information you're looking for.
+00:00:32.159 And if you're trying to apply the same steps to different projects, you will need to know
+00:00:36.450 what to look for.
+00:00:37.620 So the first thing I do is search for the project itself.
+00:00:41.970 And if it's like an open source Arduino project, you will usually find a GitHub page.
+00:00:46.890 So this is actually the first thing that comes up here.
+00:00:49.140 So I open this and this repository is where the code and just everything about this
+00:00:54.840 project lives, basically.
+00:00:56.820 And yeah, if you scroll down, you find the readme file.
+00:01:00.570 This is it, and it contains a lot of info about the project.
+00:01:04.950 Now we are looking for an installation guide, so we scroll down.
+00:01:08.940 There it is. It actually tells us to click here to go into our wiki.
+00:01:14.160 And if we do that, here we are on the installation tutorial.
+00:01:18.660 We are looking for compiling using Arduino IDE.
+00:01:21.240 So click here for all of those that just look for a quick tutorial.
+00:01:25.710 These are the steps you need to follow.
+00:01:27.690 I will go over them in this video in a bit more detail to try to prevent a lot of common
+00:01:33.300 pitfalls. But yeah, you can just follow them as they are.
+00:01:37.620 So if this is a different project and you can't find any installation tutorial on the
+00:01:43.440 readme itself, what I recommend you checking is whether or not there is a Wiki tab in the
+00:01:47.880 top because some projects like this one, they can be so big that it's not worth
+00:01:53.550 putting the entire documentation into the readme file itself.
+00:01:57.450 So GitHub has this feature where you can host a little wiki page on the repository
+00:02:03.480 itself. You just need to know that it's there, and this is where you find the
+00:02:07.740 documentation of this project.
+00:02:09.360 And in our case, we are looking for installation.
+00:02:12.000 So that's here on the right and compiling using Arduino IDE in particular.
+00:02:17.340 So if you click there we are on the same page again.
+00:02:20.730 So that's just a quick tip on finding these instructions.
+00:02:23.760 I'm also showing you this because the instructions might change in the future.
+00:02:27.360 So checking this out is always a good idea before you get started, because as projects
+00:02:32.310 evolve, they might require a different setup process.
+00:02:36.330 So yeah, this is how you find this information.
+00:02:38.820 And now let's get started.
+00:02:41.000 No text
+00:02:41.580 Ok. First of all, we need the Arduino IDE, so I look for Arduino.
+00:02:46.950 This is their home page, and if we go to software, you will find the downloads for the
+00:02:53.100 Arduino IDE. That's what we need, and I will download the Windows 7 and newer option here
+00:02:59.310 because this is a Windows computer.
+00:03:02.270 Just download. All right.
+00:03:03.840 Yeah, I agree.
+00:03:05.100 Yes. Install everything.
+00:03:07.480 OK, and then if it's done installing, we can close this.
+00:03:11.760 So if everything went right, we should be able to start Arduino.
+00:03:15.870 And as you can see, it is working.
+00:03:18.810 We have it open here.
+00:03:20.010 But what is missing is our code.
+00:03:22.920 We need to download the project so we can actually have something to compile and
+00:03:28.020 upload, of course. So I'm going back to my browser here and I'm going back to the
+00:03:29.000 No text
+00:03:32.730 installation tutorial.
+00:03:34.380 And as you can see, step one is download the source code of this project.
+00:03:38.400 Now we can just click here, and this will download a zip file containing the source
+00:03:43.530 code. Alternatively, you can go back to the main page of the repository and click on code
+00:03:50.970 and then download Zip.
+00:03:52.740 Also, another option is to go to the releases here on the right and then go to the
+00:03:58.140 latest release. Then you will find all the bin files here, but you will also find the
+00:04:03.960 source code in a zip.
+00:04:05.460 So whatever you decide doing, you just downloaded the ESP8266 Deauther V2 and I'm
+00:04:11.910 going to extract that.
+00:04:14.040 Open the folder.
+00:04:15.300 Go to the ESP8266 Deauther folder and here we find the ino file.
+00:04:20.220 That's what we are looking for.
+00:04:21.420 The ino file is always the main file for an Arduino project.
+00:04:26.370 Ok, so this is the file we want to open, so I'm just going to double click it to open it
+00:04:31.200 with the Arduino IDE.
+00:04:33.300 So here we have it, and you can see there are a lot of tabs in the top here, and those
+00:04:38.400 are all the other files in the folder.
+00:04:40.680 So this project is pretty big.
+00:04:43.230 And I think this is a good time to point out a common pitfall, and that is just having
+00:04:49.980 this ino file - it's not enough.
+00:04:51.900 You need the entire folder with all these other files.
+00:04:54.960 They are all required for this project.
+00:04:57.090 What will not work is if you go into the zip file, you know, like this, go into the
+00:05:04.010 folder, go here and then double click it.
+00:05:07.250 Let's see what happens.
+00:05:08.720 Ok, so I opened the same file, right?
+00:05:11.330 But all these other files are gone.
+00:05:13.250 They're not here. And that's because we just opened it from the zip file without actually
+00:05:17.930 extracting the other files.
+00:05:19.310 It only extracted this one file.
+00:05:21.230 So this will not work.
+00:05:22.910 You need to download the entire project and extract the folder.
+00:05:27.200 Go in there.
+00:05:28.310 Open it from here so that you see all the other files required.
+00:05:32.240 If you see them, then everything should be good to go.
+00:05:34.850 So now we have Arduino IDE installed and we have the project open.
+00:05:38.270 Arduino IDE so far, so good.
+00:05:40.100 But how do we compile this now?
+00:05:42.680 Usually you would just click the Verify button in the top left.
+00:05:46.610 But the problem is we don't have a compiler for our ESP8266 board.
+00:05:52.040 We need to install that as well to see what boards are supported in your Arduino IDE, you
+00:05:57.290 can actually go to tools, board and then select the one you're using.
+00:06:01.760 But with a clean Arduino installation, you will only see those classic Arduino boards
+00:06:06.470 and you don't see anything about an ESP8266  or Wemos D1 mini.
+00:06:11.660 We need to install them.
+00:06:13.070 And the first thing to do that is by telling the Arduino IDE where these tools are
+00:06:18.320 located, where it can find them.
+00:06:20.000 No text
+00:06:20.420 So I'm going back to the tutorial and in step three, it tells you a certain link that
+00:06:27.170 you will have to copy.
+00:06:28.490 And then in the Arduino IDE, you have to go to file preferences.
+00:06:34.820 And then here under additional boards  manager, URLs click on the little icon to the
+00:06:41.720 right and then control V to paste the link.
+00:06:46.010 You just copy it if you have multiple URLs in here because you run a couple of projects
+00:06:52.670 and you can just add more URLs line by line.
+00:06:55.400 But I only have that one link, so I'm just going to click OK and then save the settings
+00:07:00.680 by clicking OK.
+00:07:02.180 And now we've added those tools, but we haven't actually installed them yet.
+00:07:06.000 No text
+00:07:06.170 So to do that, we go to tools board port manager and now it's downloading a list of
+00:07:13.160 all the available tools.
+00:07:14.330 And once that's done, we can type deauther  in the search bar here.
+00:07:19.160 Press enter and this should give us the  deauther ESP8266 boards by spacehuhn
+00:07:25.220 technologies. That's the package we need because this is specifically for the project
+00:07:29.900 we are trying to install here.
+00:07:31.460 And so I'm just going to click Install.
+00:07:35.750 Ok, once it's installed, I can close this and if everything worked, we should now be
+00:07:38.000 No text
+00:07:40.820 able to go to tools, board and see deauther ESP8266 boards appear in the list and now I
+00:07:49.370 can select the Lolin Wemos d1 Mini because that's the board I am using here.
+00:07:54.770 So I click that.
+00:07:56.180 And now if I go back to tools once again I see that a few options just popped up.
+00:08:02.210 For example, we can change the upload speed.
+00:08:04.730 So if you have troubles uploading the code to the board, you can try lowering this, for
+00:08:09.590 example, to 115200.
+00:08:11.540 That should always work.
+00:08:13.790 You can change the flash size, one megabyte is a good choice if you're just unsure about
+00:08:19.370 the memory that your board has, so you can just leave that there.
+00:08:24.770 Erase Flash is a good option if you try to override a previous firmware that might have
+00:08:32.210 kept a few settings alive and could mess with the new installation.
+00:08:36.470 So, for example, you can select sketch plus WiFi settings, so it would overwrite the
+00:08:41.960 code, but also previous WiFi configurations like SSIDs or known networks.
+00:08:47.930 And then we have the deauther config.
+00:08:50.090 This is specifically for this project, and we can select the Wemos d1 mini here to
+00:08:54.920 basically indicate that we are running this on the bare dev board.
+00:08:58.550 Or we can select one of the display examples and to explain that I have to go back.
+00:09:04.400 So in the wiki, we actually see a section called set up display and buttons.
+00:09:10.290 And here you find a tutorial about setting up these little OLED displays to use them
+00:09:17.030 with the deauther firmware.
+00:09:18.710 And you see a few examples set up here telling you which pins to connect.
+00:09:24.230 And if you want to recreate that exact setup like here, you can now select the
+00:09:29.660 corresponding config here, so the display and buttons will actually work.
+00:09:34.340 But since we are running this on the bare  Wemos board, we don't need that.
+00:09:37.220 We don't need the display.
+00:09:38.240 And so I just keep it as it is.
+00:09:40.760 So if everything is set up properly, we should now be able to click the Verify button
+00:09:45.200 in the top left, and this will actually start the compiler.
+00:09:49.130 Ok, so this is what we like to see.
+00:09:51.380 There's no error.
+00:09:52.510 It says Done compiling a quick tip.
+00:09:54.680 If you want to see more information about the compilation process, you can go to file
+00:09:58.970 preferences and show verbose output during compilation.
+00:10:05.540 And if you want, you can also enable compiler warnings here, but OK, if you didn't
+00:10:11.000 No text
+00:10:11.540 run into any problems, then we can continue by connecting the board.
+00:10:16.850 So I'm going to connect this to the computer now.
+00:10:20.000 Windows made it at a connection sound, so I know it's recognized the device.
+00:10:24.530 And if I go to tools, I now have a port show up here.
+00:10:28.880 I don't have any other COM port available, so I can be sure this is the board that I
+00:10:33.950 just connected.
+00:10:35.630 If you don't see a new COM port pop up, then check the cable.
+00:10:40.220 Some cables are power only.
+00:10:41.990 Those are usually used for phone chargers, for example, so they don't transmit any data.
+00:10:46.740 And so your computer cannot actually talk to this board.
+00:10:49.670 So on the Wiki tutorial below, compiling using Arduino IDE, you actually have a
+00:10:53.990 section called installation tips and tricks.
+00:10:56.810 So that's where you find some good information, and this is also where you can
+00:11:00.440 find links to the drivers.
+00:11:02.210 So if you can't find the COM port, if your computer doesn't recognize the board when you
+00:11:06.980 plug it in, maybe you need to install one of those two drivers.
+00:11:10.760 Those are the most commonly used chips for these ESP8266 development boards.
+00:11:15.680 And yeah, make sure you have them installed if your system doesn't recognize them by
+00:11:20.090 default. Now, if you have multiple COM  ports available.
+00:11:23.900 So for example, here I have COM4 and COM5  five, and I don't know which one of those is
+00:11:28.910 the development board I have connected.
+00:11:31.010 I can just disconnect it.
+00:11:33.200 Check the list again, and I see that COM4  disappeared.
+00:11:38.030 And now just to double check, I'm going to plug that back in and I see that.
+00:11:43.070 COM4 re-appeared.
+00:11:44.330 So I know COM4 is this board in particular.
+00:11:48.740 In windows, you can also open the device manager and look at Ports (COM & LPT), and
+00:11:55.370 maybe you can find additional information on the components available.
+00:11:59.150 For example, five is just some ordinary USB  serial port apparently, and COM4 tells us the
+00:12:05.960 serial chip that is being used here, and it's using the CP210x driver.
+00:12:11.060 And I also know that the drivers are properly installed for this device.
+00:12:14.870 But if you successfully connected your  board, select the COM port and then we can
+00:12:18.740 click the upload button in the top left, this will start the compiler.
+00:12:24.110 And now we can actually see the verbose output we enabled earlier and now it is
+00:12:28.880 actually uploading. So here we see the progress.
+00:12:31.550 Pretty interesting.
+00:12:33.560 This is what we like to see.
+00:12:35.270 That's it done uploading.
+00:12:37.220 So how do we check if that works, where we can check if the pwned network shows up in
+00:12:42.260 our network list. Because that's a network the deauther creates.
+00:12:46.160 What we can also do is go to Tools, serial monitor and now make sure to select 115200
+00:12:55.230 baud  and then type something like help, for example.
+00:12:59.570 And you should see an output like this.
+00:13:03.230 So if that works, then you have successfully installed the ESP8266 deauther V2 and you
+00:13:09.170 are now able to use it now.
+00:13:10.000 No text
+00:13:11.210 Since we have already set up Arduino IDE here and I have made a few tutorials on the D
+00:13:16.550 eauther V3 already.
+00:13:17.900 I want to show you how to install that as well.
+00:13:20.930 So we go back to our repository here and in the top left here you can select different
+00:13:30.830 branches. So by default, this is V2 and that's the version we just installed.
+00:13:36.050 But I want to show you how to install the version three and for that we have to switch
+00:13:40.400 to that branch.
+00:13:42.050 And now you see, it also has a different readme with a few infos.
+00:13:46.850 You cannot connect to it using a web interface and you cannot use a display that's
+00:13:51.740 very important to note.
+00:13:53.180 However, this version has a lot more complex features and attacks you can run with it.
+00:13:59.870 To learn more about that.
+00:14:00.920 Check the other videos we did on the  deauther V3.
+00:14:03.560 So, yeah, how do we install this?
+00:14:05.000 Well, first of all, you can also scroll down and it will tell you how to install using the
+00:14:08.480 bin file the Arduino IDE and even Arduino IDE clear, which is pretty cool.
+00:14:14.300 We are interested in installing using Arduino IDE, and you will notice that they
+00:14:18.530 basically share the same steps to set it up.
+00:14:20.990 So I'm going to click here to download the source code.
+00:14:24.530 So now I have ESP8266_deauther-3.zip and I'm going to extract that, open the folder open
+00:14:32.720 ESP8266_deauther and open the ino file here.
+00:14:37.550 Now I am in Arduino IDE and you can see that the code looks a bit different, but compiling
+00:14:42.410 and uploading this is pretty much the same.
+00:14:44.120 We go to tools, select our board.
+00:14:47.390 Maybe you notice that there is no deauther  Andromeda listed here, but don't worry if you
+00:14:52.130 have one, you can just select the Wemos d1  mini as well.
+00:14:55.070 It doesn't make any difference in this case.
+00:14:57.380 We can also leave all the other configurations as they are.
+00:15:01.340 For example, the deauther config is made for the deauther V2, and so changing this does
+00:15:07.880 not make any difference when compiling the  deauther v3 firmware.
+00:15:11.840 But anyway, we select our COM Port, then we just click upload.
+00:15:15.620 Now, once it's done uploading, we go to tools serial monitor.
+00:15:19.640 Make sure it's set to the right board rate and type help.
+00:15:23.090 And we should see a bunch of commands.
+00:15:26.190 Can also type chicken to see a beautiful ASCII chicken.
+00:15:30.290 If we type welcome, then we see its version 3.0 dev.
+00:15:34.160 But yeah, this is pretty much the entire setup process.
+00:15:38.000 No text
+00:15:38.180 And if this video helped you set up your offer, let us know in the comments.
+00:15:42.080 Leave a like and subscribe for more upcoming videos.
+00:15:45.170 And yeah, have a nice day.
